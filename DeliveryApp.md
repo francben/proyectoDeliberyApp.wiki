@@ -1,0 +1,1 @@
+Se generó el esqueleto del proyecto "DeliveryApp" con el comando de rails.
